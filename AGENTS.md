@@ -37,6 +37,7 @@ The repo turns operational friction into reusable AI assets: prompts for manager
 | `starter-projects/tlh-sph-efficiency-explorer/` | Offline TLH/SPH decomposition (which lever moved?) — companion to the Signal Lab |
 | `starter-projects/priority-metrics-intelligence/` | Offline monthly metric comparisons, risk lineage, configured patterns, and deterministic baseline outlook |
 | `starter-projects/operations-decision-lab/` | Offline leakage-safe volume baselines plus an independent hard-constraint oracle for supplied synthetic plans (advisory only; no route generation or dispatch) |
+| `starter-projects/ai-compute-efficiency-lab/` | Offline KV-cache/VRAM footprint sizing, peak/off-peak Time-of-Use inference economics & cloud breakeven, and feasible Pareto frontier evaluator (advisory only; `winner: null`) |
 | `starter-projects/fhe-private-scoring-spike/` | Executed Phase 7 research benchmark: encrypted scoring with Concrete ML (synthetic, local) |
 | `starter-projects/forecast-foundation-model-spike/` | Executed Phase 5 benchmark: Chronos-Bolt vs the Signal Lab ensemble (ensemble won) |
 | `starter-projects/adk-shift-brief-agent/` | First ADK agent (offline-tested starter kit) — read-only tools, synthetic signals, Gemini Enterprise-ready |

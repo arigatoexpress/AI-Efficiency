@@ -1,0 +1,250 @@
+{
+  "analyzerVersion": "0.1.0",
+  "candidates": [
+    {
+      "candidateId": "SYNTH-CANDIDATE-01",
+      "constraintViolations": [],
+      "dominatedBy": [],
+      "economics": {
+        "allPeakCounterfactualFitsPeakWindow": true,
+        "amortizedHardwareMonthlyUsd": 61.1111111111111,
+        "breakevenMonths": 6.06981136351169,
+        "breakevenStatus": "within_amortization_horizon",
+        "capacityFits": true,
+        "cloudBlendedUsdPerMillionTokens": 2,
+        "cloudMonthlyUsd": 400,
+        "netMonthlySavingsVsCloudUsd": 301.338373435504,
+        "offPeakActiveHours": 162.196679438059,
+        "offPeakCapacityFits": true,
+        "onSiteUsdPerMillionTokens": 0.493308132822478,
+        "operatingMonthlyUsd": 37.5505154533844,
+        "peakActiveHours": 54.0655598126863,
+        "peakCapacityFits": true,
+        "totalEnergyKwh": 89.9118859088974,
+        "totalOnSiteMonthlyUsd": 98.6616265644955,
+        "touBatchShiftSavingsMonthlyUsd": 6.85483716475096,
+        "touElectricityMonthlyUsd": 12.5505154533844
+      },
+      "feasible": true,
+      "hardwareId": "SYNTH-GPU-01",
+      "metrics": {
+        "decodeTokensPerSec": 58,
+        "p95TtftMs": 420,
+        "qualityScore": 0.84
+      },
+      "modelId": "SYNTH-MODEL-01",
+      "onParetoFrontier": true,
+      "paretoStatus": "pareto_optimal",
+      "vram": {
+        "headroomBytes": 2395240960,
+        "kvBytesPerToken": 98304,
+        "kvTotalBytes": 6442450944,
+        "kvTotalGiB": 6,
+        "maxFeasibleContextTokensPerSlot": 18106,
+        "runtimeOverheadBytes": 1342177280,
+        "totalFootprintBytes": 14784628224,
+        "totalFootprintGiB": 13.7692580223083,
+        "totalVramBytes": 17179869184,
+        "usableSlackBytes": 677254041,
+        "usableVramBytes": 15461882265,
+        "vramFits": true,
+        "weightBytes": 7000000000
+      }
+    },
+    {
+      "candidateId": "SYNTH-CANDIDATE-02",
+      "constraintViolations": [],
+      "dominatedBy": [],
+      "economics": {
+        "allPeakCounterfactualFitsPeakWindow": true,
+        "amortizedHardwareMonthlyUsd": 100,
+        "breakevenMonths": 10.3715447925058,
+        "breakevenStatus": "within_amortization_horizon",
+        "capacityFits": true,
+        "cloudBlendedUsdPerMillionTokens": 2,
+        "cloudMonthlyUsd": 400,
+        "netMonthlySavingsVsCloudUsd": 247.103548412698,
+        "offPeakActiveHours": 197.032436162871,
+        "offPeakCapacityFits": true,
+        "onSiteUsdPerMillionTokens": 0.764482257936508,
+        "operatingMonthlyUsd": 52.8964515873016,
+        "peakActiveHours": 65.677478720957,
+        "peakCapacityFits": true,
+        "totalEnergyKwh": 129.405502645503,
+        "totalOnSiteMonthlyUsd": 152.896451587302,
+        "touBatchShiftSavingsMonthlyUsd": 10.366369047619,
+        "touElectricityMonthlyUsd": 17.8964515873016
+      },
+      "feasible": true,
+      "hardwareId": "SYNTH-GPU-02",
+      "metrics": {
+        "decodeTokensPerSec": 46,
+        "p95TtftMs": 510,
+        "qualityScore": 0.91
+      },
+      "modelId": "SYNTH-MODEL-02",
+      "onParetoFrontier": true,
+      "paretoStatus": "pareto_optimal",
+      "vram": {
+        "headroomBytes": 6364223744,
+        "kvBytesPerToken": 65536,
+        "kvTotalBytes": 4294967296,
+        "kvTotalGiB": 4,
+        "maxFeasibleContextTokensPerSlot": 30831,
+        "runtimeOverheadBytes": 1610612736,
+        "totalFootprintBytes": 19405580032,
+        "totalFootprintGiB": 18.072854757309,
+        "totalVramBytes": 25769803776,
+        "usableSlackBytes": 3787243366,
+        "usableVramBytes": 23192823398,
+        "vramFits": true,
+        "weightBytes": 13500000000
+      }
+    },
+    {
+      "candidateId": "SYNTH-CANDIDATE-03",
+      "constraintViolations": [],
+      "dominatedBy": [
+        "SYNTH-CANDIDATE-01",
+        "SYNTH-CANDIDATE-02"
+      ],
+      "economics": {
+        "allPeakCounterfactualFitsPeakWindow": true,
+        "amortizedHardwareMonthlyUsd": 100,
+        "breakevenMonths": 10.3983842481181,
+        "breakevenStatus": "within_amortization_horizon",
+        "capacityFits": true,
+        "cloudBlendedUsdPerMillionTokens": 2,
+        "cloudMonthlyUsd": 400,
+        "netMonthlySavingsVsCloudUsd": 246.207633234127,
+        "offPeakActiveHours": 219.246031746032,
+        "offPeakCapacityFits": true,
+        "onSiteUsdPerMillionTokens": 0.768961833829365,
+        "operatingMonthlyUsd": 53.792366765873,
+        "peakActiveHours": 73.0820105820106,
+        "peakCapacityFits": true,
+        "totalEnergyKwh": 136.432288359788,
+        "totalOnSiteMonthlyUsd": 153.792366765873,
+        "touBatchShiftSavingsMonthlyUsd": 11.1568824404762,
+        "touElectricityMonthlyUsd": 18.792366765873
+      },
+      "feasible": true,
+      "hardwareId": "SYNTH-GPU-02",
+      "metrics": {
+        "decodeTokensPerSec": 42,
+        "p95TtftMs": 560,
+        "qualityScore": 0.84
+      },
+      "modelId": "SYNTH-MODEL-01",
+      "onParetoFrontier": false,
+      "paretoStatus": "dominated",
+      "vram": {
+        "headroomBytes": 7216740096,
+        "kvBytesPerToken": 98304,
+        "kvTotalBytes": 6442450944,
+        "kvTotalGiB": 6,
+        "maxFeasibleContextTokensPerSlot": 28183,
+        "runtimeOverheadBytes": 1610612736,
+        "totalFootprintBytes": 18553063680,
+        "totalFootprintGiB": 17.2788870334625,
+        "totalVramBytes": 25769803776,
+        "usableSlackBytes": 4639759718,
+        "usableVramBytes": 23192823398,
+        "vramFits": true,
+        "weightBytes": 10500000000
+      }
+    },
+    {
+      "candidateId": "SYNTH-CANDIDATE-04",
+      "constraintViolations": [
+        "VRAM_HEADROOM_EXCEEDED"
+      ],
+      "dominatedBy": [],
+      "economics": {
+        "allPeakCounterfactualFitsPeakWindow": true,
+        "amortizedHardwareMonthlyUsd": 61.1111111111111,
+        "breakevenMonths": 6.14355642847341,
+        "breakevenStatus": "within_amortization_horizon",
+        "capacityFits": true,
+        "cloudBlendedUsdPerMillionTokens": 2,
+        "cloudMonthlyUsd": 400,
+        "netMonthlySavingsVsCloudUsd": 296.987658813701,
+        "offPeakActiveHours": 243.107769423559,
+        "offPeakCapacityFits": true,
+        "onSiteUsdPerMillionTokens": 0.515061705931495,
+        "operatingMonthlyUsd": 41.901230075188,
+        "peakActiveHours": 81.0359231411863,
+        "peakCapacityFits": true,
+        "totalEnergyKwh": 124.035137844612,
+        "totalOnSiteMonthlyUsd": 103.012341186299,
+        "touBatchShiftSavingsMonthlyUsd": 10.6937030075188,
+        "touElectricityMonthlyUsd": 16.901230075188
+      },
+      "feasible": false,
+      "hardwareId": "SYNTH-GPU-01",
+      "metrics": {
+        "decodeTokensPerSec": 38,
+        "p95TtftMs": 690,
+        "qualityScore": 0.92
+      },
+      "modelId": "SYNTH-MODEL-02",
+      "onParetoFrontier": false,
+      "paretoStatus": "infeasible_excluded",
+      "vram": {
+        "headroomBytes": -16798112736,
+        "kvBytesPerToken": 262144,
+        "kvTotalBytes": 17179869184,
+        "kvTotalGiB": 16,
+        "maxFeasibleContextTokensPerSlot": 0,
+        "runtimeOverheadBytes": 1610612736,
+        "totalFootprintBytes": 33977981920,
+        "totalFootprintGiB": 31.6444616019726,
+        "totalVramBytes": 17179869184,
+        "usableSlackBytes": -18516099655,
+        "usableVramBytes": 15461882265,
+        "vramFits": false,
+        "weightBytes": 15187500000
+      }
+    }
+  ],
+  "limitations": [
+    "advisory_evidence_only_no_procurement_authorization",
+    "single_node_static_concurrency_envelope",
+    "steady_monthly_volume_no_queueing_burst_simulation"
+  ],
+  "methods": [
+    "exact_gqa_kv_cache_and_resident_weight_vram_accounting",
+    "hard_constraint_feasibility_before_multi_objective_pareto",
+    "time_of_use_peak_offpeak_energy_and_cloud_breakeven"
+  ],
+  "provenance": {
+    "benchmarkSuiteId": "SYNTH-BENCH-01",
+    "dataClassification": "synthetic",
+    "policyVersion": "sizing-policy-v1",
+    "snapshotTime": "2026-07-15T12:00:00Z",
+    "workloadId": "SYNTH-WORKLOAD-01"
+  },
+  "schemaVersion": "1.0.0",
+  "summary": {
+    "feasibleCandidateIds": [
+      "SYNTH-CANDIDATE-01",
+      "SYNTH-CANDIDATE-02",
+      "SYNTH-CANDIDATE-03"
+    ],
+    "infeasibleCandidateIds": [
+      "SYNTH-CANDIDATE-04"
+    ],
+    "paretoFrontierIds": [
+      "SYNTH-CANDIDATE-01",
+      "SYNTH-CANDIDATE-02"
+    ],
+    "winner": null
+  },
+  "validation": {
+    "candidateCount": 4,
+    "contextTokens": 16384,
+    "maxConcurrency": 4,
+    "result": "passed",
+    "totalTokensMonthly": 200000000
+  }
+}

@@ -219,6 +219,10 @@ before you act on it.**
 
 ### Where this connects in the repo
 
+- [AI Compute Efficiency Lab](../starter-projects/ai-compute-efficiency-lab/README.md) —
+  offline deterministic CLI that turns this guide's memory, context-window,
+  off-peak batch electricity, and cloud-breakeven tradeoffs into exact,
+  reproducible numbers on synthetic or scrubbed benchmark inputs.
 - [Forecasting model license review](forecasting-model-license-review.md) — the
   same "check the license and reproduce the result before trusting it"
   discipline, applied to forecasting models.
