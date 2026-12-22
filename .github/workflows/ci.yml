@@ -26,6 +26,8 @@ jobs:
         run: node --test scripts/demo.test.mjs
       - name: Operations Decision Lab checks (privacy, forecasting, feasibility, workflow)
         run: node --test starter-projects/operations-decision-lab/test/*.test.mjs
+      - name: AI Compute Efficiency Lab checks (privacy, VRAM, TOU economics, Pareto, workflow)
+        run: node --test starter-projects/ai-compute-efficiency-lab/test/*.test.mjs
       - name: Check docs (links, prompt-count claims, HTML balance, CSP)
         run: node scripts/check-docs.mjs
       - name: Prompt index in sync (prompts.json + explorer match the markdown)
